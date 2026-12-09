@@ -44,7 +44,7 @@ export default function ChatScreen() {
           {chat.mensajes.map((mensaje, index) => (
             <div
               key={index}
-              className={mensaje.autor === 'YO' ? 'burbuja mia' : 'burbuja suya'}
+              className={mensaje.autor === 'user' ? 'burbuja mia' : 'burbuja suya'}
             >
               <p>{mensaje.contenido}</p>
               <span>{mensaje.hora}</span>
