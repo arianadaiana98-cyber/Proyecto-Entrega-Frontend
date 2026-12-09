@@ -34,20 +34,22 @@ export default function LoginScreen() {
     navigate('/home')
   }
 
-  return (
-    <div>
-      <h1>Bahía Chat</h1>
-      <form onSubmit={handleSubmit}>
-        <label htmlFor="nombre">Nombre</label>
-        <input id="nombre" name="nombre" value={form.nombre} onChange={handleChange} />
+   return (
+    <div className="login">
+      <div className="login-caja">
+        <h1>Bahía Chat</h1>
+        <form onSubmit={handleSubmit}>
+          <label htmlFor="nombre">Nombre</label>
+          <input id="nombre" name="nombre" value={form.nombre} onChange={handleChange} />
 
-        <label htmlFor="email">Email</label>
-        <input id="email" name="email" type="email" value={form.email} onChange={handleChange} />
+          <label htmlFor="email">Email</label>
+          <input id="email" name="email" type="email" value={form.email} onChange={handleChange} />
 
-        {error && <p>{error}</p>}
+          {error && <p className="error">{error}</p>}
 
-        <button type="submit">Ingresar</button>
-      </form>
+          <button className="boton" type="submit">Ingresar</button>
+        </form>
+      </div>
     </div>
   )
 }

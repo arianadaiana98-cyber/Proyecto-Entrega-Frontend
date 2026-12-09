@@ -18,15 +18,16 @@ export default function MessageForm(props) {
     setTexto('')
   }
 
-  return (
-    <form onSubmit={handleSubmit}>
+ return (
+    <form className="form-mensaje" onSubmit={handleSubmit}>
       <input
         type="text"
         placeholder="Escribí un mensaje"
+        aria-label="Mensaje"
         value={texto}
         onChange={handleChange}
       />
-      <button type="submit">Enviar</button>
+      <button className="boton" type="submit">Enviar</button>
     </form>
   )
 }
