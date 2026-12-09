@@ -13,7 +13,7 @@ export const initialChatState = [
     nombre: 'Ana Paula',
     ultima_conexion: 'Hoy 14:30',
     mensajes: [
-      { autor: 'user', contenido: 'Hola, ¿qué temática elegís?, así te digo el precio', hora: '14:00' },
+      { autor: 'user', contenido: 'Hola, ¿qué temática elegís?, querés que te pase el catálogo?', hora: '14:00' },
     ],
   },
 ]
