@@ -19,7 +19,7 @@ export function ChatContextProvider(props) {
         const nuevoMensaje = {
             autor: 'user',
             contenido: mensaje,
-            hora: new Date().toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false }),
+            hora: new Date().toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' }),
         }
 
         setChats(chats.map(chat =>

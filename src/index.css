@@ -54,8 +54,6 @@ button {
 
 .panel-chat {
   background-color: var(--fondo-chat);
-  background-image: radial-gradient(rgba(142, 85, 114, 0.18) 1.5px, transparent 1.5px);
-  background-size: 20px 20px;
 }
 
 .barra {
